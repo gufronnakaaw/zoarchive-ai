@@ -1,0 +1,8 @@
+env/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.vscode/
+*.pkl
+!chatbot2.pkl
